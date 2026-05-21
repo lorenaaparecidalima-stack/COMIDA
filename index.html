@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cozinheiras da Vila</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#fff8e7;
+      color:#333;
+    }
+
+    header{
+      background:#ffcc00;
+      padding:20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:42px;
+    }
+
+    nav{
+      margin-top:10px;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:#000;
+      margin:0 15px;
+      font-weight:bold;
+    }
+
+    .banner{
+      background:linear-gradient(to right,#ffd54f,#ff9800);
+      padding:80px 20px;
+      text-align:center;
+    }
+
+    .banner h2{
+      font-size:50px;
+      margin-bottom:20px;
+    }
+
+    .banner p{
+      font-size:22px;
+      margin-bottom:30px;
+    }
+
+    .botao{
+      background:#d32f2f;
+      color:white;
+      padding:15px 30px;
+      border:none;
+      border-radius:10px;
+      font-size:18px;
+      cursor:pointer;
+    }
+
+    .produtos{
+      padding:60px 20px;
+      text-align:center;
+    }
+
+    .cards{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:20px;
+      margin-top:40px;
+    }
+
+    .card{
+      background:white;
+      width:300px;
+      padding:20px;
+      border-radius:15px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img{
+      width:100%;
+      border-radius:10px;
+      margin-bottom:15px;
+    }
+
+    .card h3{
+      margin-bottom:10px;
+    }
+
+    .preco{
+      color:#d32f2f;
+      font-size:24px;
+      font-weight:bold;
+      margin-top:15px;
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:30px;
+      margin-top:50px;
+    }
+
+    @media(max-width:768px){
+      .banner h2{
+        font-size:36px;
+      }
+
+      .cards{
+        flex-direction:column;
+        align-items:center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🍗 Cozinheiras da Vila</h1>
+
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="banner" id="inicio">
+    <h2>As Melhores Coxinhas da Cidade</h2>
+    <p>Coxinhas artesanais feitas com muito sabor e carinho.</p>
+
+    <button class="botao">
+      Fazer Pedido
+    </button>
+  </section>
+
+  <section class="produtos" id="produtos">
+    <h2>Nossos Produtos</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?q=80&w=1200&auto=format&fit=crop" alt="Coxinha">
+
+        <h3>Coxinha Tradicional</h3>
+
+        <p>Frango temperado e massa cremosa.</p>
+
+        <div class="preco">R$ 8,00</div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?q=80&w=1200&auto=format&fit=crop" alt="Coxinha Catupiry">
+
+        <h3>Coxinha com Catupiry</h3>
+
+        <p>Recheio cremoso e muito sabor.</p>
+
+        <div class="preco">R$ 10,00</div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1200&auto=format&fit=crop" alt="Mini Coxinhas">
+
+        <h3>Mini Coxinhas</h3>
+
+        <p>Perfeitas para festas e eventos.</p>
+
+        <div class="preco">R$ 45,00 cento</div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer id="contato">
+    <h2>Contato</h2>
+
+    <p>📱 (43) 99999-9999</p>
+
+    <p>📍 Santo Antônio da Platina - PR</p>
+
+    <p>© 2026 Cozinheiras da Vila</p>
+  </footer>
+
+</body>
+</html>
